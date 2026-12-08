@@ -6,6 +6,6 @@
 
 <br/><br/>
 
-<img width="100%" alt="Tartarugas ninjas em pixel art a apanhar quadradinhos verdes" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/tartarugas-ninjas.svg" />
+<img width="100%" alt="Tartarugas ninjas clássicas em pixel art a apanhar quadradinhos verdes" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/tartarugas-classicas.svg" />
 
 </div>
