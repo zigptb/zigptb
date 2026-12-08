@@ -6,10 +6,6 @@
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/pacman-contribution-graph.svg" />
-  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/pacman-contribution-graph.svg" />
-</picture>
+<img width="100%" alt="Naruto vs Sasuke em pixel art" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/naruto-vs-sasuke.svg" />
 
 </div>
