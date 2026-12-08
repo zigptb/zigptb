@@ -6,6 +6,6 @@
 
 <br/><br/>
 
-<img width="100%" alt="Tartarugas ninjas a apanhar as contribuições do zig" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/tartarugas-reais.svg" />
+<img width="100%" alt="Tartarugas ninjas a apanhar as contribuições do zig" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/tartarugas-reais.svg?v=2" />
 
 </div>
