@@ -2,14 +2,14 @@
 
 # Hey 👋 What's Up?
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=FF3FD4&center=true&vCenter=true&width=560&lines=Eu+sou+o+zig+%F0%9F%98%88;A+aprender+programa%C3%A7%C3%A3o;Bots+e+minip%C3%A1ginas" alt="zig" />
+<img height="64" src="https://skillicons.dev/icons?i=java,py,cpp,js&theme=dark" alt="Java, Python, C++ e JavaScript" />
 
-</div>
+<br/><br/>
 
-### 🛠️ Linguagens
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=java,py,cpp,js&theme=dark" alt="Java, Python, C++ e JavaScript" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zigptb/zigptb/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/zigptb/zigptb/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man das contribuições" src="https://raw.githubusercontent.com/zigptb/zigptb/output/pacman-contribution-graph.svg" />
+</picture>
 
 </div>
