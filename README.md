@@ -6,24 +6,10 @@
 
 </div>
 
-### 😈 Sobre mim
-
-- 🌱 A aprender programação do zero
-- 🤖 Interessado em bots e minipáginas
-
 ### 🛠️ Linguagens
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=java,py,cpp,js&theme=dark" alt="Java, Python, C++ e JavaScript" />
-
-</div>
-
-### 📊 GitHub
-
-<div align="center">
-
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=zigptb&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff3fd4&icon_color=8b5cf6&text_color=ffffff" alt="Estatísticas do GitHub" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zigptb&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=ff3fd4&text_color=ffffff" alt="Linguagens mais usadas" />
 
 </div>
