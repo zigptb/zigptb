@@ -6,6 +6,6 @@
 
 <br/><br/>
 
-<img width="100%" alt="Naruto vs Sasuke em pixel art" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/naruto-vs-sasuke.svg" />
+<img width="100%" alt="Naruto vs Sasuke em pixel art" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/naruto-vs-sasuke.svg?v=2" />
 
 </div>
