@@ -6,6 +6,6 @@
 
 <br/><br/>
 
-<img width="100%" alt="Nave em pixel art a atirar nas contribuições do zig" src="https://raw.githubusercontent.com/zigptb/zigptb/main/assets/nave-atirando.svg" />
+
 
 </div>
